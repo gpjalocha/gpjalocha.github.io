@@ -1,2 +1,1 @@
-# TileRush. The AdMob line goes here once the publisher ID exists:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-7724698600899943, DIRECT, f08c47fec0942fa0
